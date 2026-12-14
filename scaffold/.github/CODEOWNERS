@@ -1,0 +1,14 @@
+# Code owners are asked to review changes to the paths they own.
+# Replace {{CODEOWNER}} with a real username or team (for example
+# @username or @organisation/team) before publishing, and delete
+# rows for paths this project does not have.
+# The last matching pattern wins, so list broad rules first.
+
+*                       {{CODEOWNER}}
+/.github/               {{CODEOWNER}}
+/docs/                  {{CODEOWNER}}
+/scripts/               {{CODEOWNER}}
+/README.md              {{CODEOWNER}}
+/LICENSE                {{CODEOWNER}}
+/SECURITY.md            {{CODEOWNER}}
+/CODE_OF_CONDUCT.md     {{CODEOWNER}}
