@@ -1,0 +1,14 @@
+# Issue chooser configuration.
+# Replace every {{TOKEN}} with a real value before publishing; links
+# here must point at pages that actually exist.
+blank_issues_enabled: false
+contact_links:
+  - name: Usage questions and support
+    url: "{{SUPPORT_URL}}"
+    about: Ask how to use the project. See SUPPORT.md for the right channel.
+  - name: Security reports
+    url: "{{SECURITY_REPORT_URL}}"
+    about: Report a vulnerability privately. Never open a public issue for one.
+  - name: Documentation
+    url: "{{DOCUMENTATION_URL}}"
+    about: Read the guides and reference before opening an issue.

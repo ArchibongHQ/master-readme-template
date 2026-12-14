@@ -1,0 +1,61 @@
+name: Bug report
+description: Report something that does not work as documented
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search existing issues first.
+        For a security problem, do not use this form: follow the
+        private reporting route in SECURITY.md instead.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release, version number, or commit you are running.
+      placeholder: "{{VERSION_EXAMPLE}}"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, platform, and relevant tool versions.
+      placeholder: "{{ENVIRONMENT_EXAMPLE}}"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest sequence that triggers the problem, in order.
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. See the error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: >-
+        What happened instead. Paste error messages as text, and remove
+        secrets or personal data before submitting.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Logs, screenshots, or workarounds you have already tried.
+    validations:
+      required: false
