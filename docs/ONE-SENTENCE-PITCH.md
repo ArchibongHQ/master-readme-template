@@ -21,7 +21,10 @@ For a project or product rather than a company, adapt the opening only:
 > **{{secret sauce}}**.
 
 If you cannot describe the project in one sentence, you do not understand it
-well enough yet. Fix the definition, not the sentence.
+well enough yet. Fix the definition, not the sentence. This sentence is the
+opening line of every pitch at any length — elevator, three minutes, twenty
+minutes — and of every description at any length. Memorability is the goal:
+the reader should be able to repeat it back.
 
 ## The four components
 
@@ -32,14 +35,23 @@ well enough yet. Fix the definition, not the sentence.
    defined narrowly: a job function, a stage, a size, a place. "Women",
    "small businesses", "consumers", "developers" and "everyone" are too
    large to mean anything. "Office administrators at companies with fewer
-   than 50 staff" is an audience.
+   than 50 staff" is an audience. In business-to-business work, name the
+   individual buyer — the person who signs — not the company. Specificity
+   signals that the market is understood.
 3. **Problem solved.** In words everyone understands: "reduce the time
    collecting bill payments", "turn weekly lists into tidy reports". The
    problem connects the offering to the audience; without it, the sentence
-   is a feature list.
+   is a feature list. It must also show how this is better than the
+   existing alternatives — if a search engine already does it, the sentence
+   must say why this wins — and, where the project is commercial, hint at
+   the revenue model: a hand in the transaction, not a bystander's view
+   of it.
 4. **Secret sauce.** The unique approach that shows mastery of the problem:
-   the method, the data, the network, the constraint you removed. Where the
-   project is commercial, the sauce should also hint at how it makes money.
+   the method, the data, the network, the constraint you removed. It
+   differentiates the project from the competition or hooks the audience
+   in a way that makes it memorable — ideally the thing that keeps them
+   coming back. Never leave it out; a pitch without sauce is a description
+   of a category.
 
 ## The rules
 
