@@ -198,8 +198,10 @@ class Report:
 def _canonical(heading: str) -> str:
     cleaned = re.sub(r"[^A-Za-z0-9+& ]", "", heading).strip()
     cleaned = re.sub(r"\s+", " ", cleaned)
-    if cleaned in {name for names in PROFILES.values() for name in names}:
-        return cleaned
+    canonical = {name.lower(): name
+                 for names in PROFILES.values() for name in names}
+    if cleaned.lower() in canonical:
+        return canonical[cleaned.lower()]
     return ALIASES.get(cleaned.lower(), cleaned)
 
 
@@ -323,8 +325,9 @@ def check_text(text: str, profile: str = "full") -> Report:
     if pitch_match:
         pitch = pitch_match.group(1)
         hype = re.findall(
-            r"\b(first|only|huge|best|revolutionary|world-class|"
-            r"cutting-edge|game-changing|ultimate|perfect)\b",
+            r"\b(the first|the only|first-ever|huge|the best|best-in-class|"
+            r"revolutionary|world-class|cutting-edge|game-changing|"
+            r"ultimate|perfect)\b",
             pitch, re.IGNORECASE)
         if hype:
             add("warn", "pitch",

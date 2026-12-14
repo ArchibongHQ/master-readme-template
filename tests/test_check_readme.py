@@ -244,6 +244,20 @@ MIT. {filler(10)}
         report = check_readme.check_text(text, profile="lite")
         self.assertNotIn("tokens", codes(report))
 
+    def test_hyphenated_first_is_not_hype(self):
+        text = lite_readme().replace(
+            "A small tool that converts lists into tidy reports for its users.",
+            "**Sample Tool is a local-first desktop application to help "
+            "office administrators turn lists into reports with templates, "
+            "asking only where a human should decide.**")
+        report = check_readme.check_text(text, profile="lite")
+        self.assertNotIn("pitch", codes(report))
+
+    def test_heading_case_is_canonicalised(self):
+        text = lite_readme().replace("## What It Does", "## WHAT IT DOES")
+        report = check_readme.check_text(text, profile="lite")
+        self.assertNotIn("heading", codes(report))
+
 
 if __name__ == "__main__":
     unittest.main()
