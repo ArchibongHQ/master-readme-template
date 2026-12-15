@@ -11,7 +11,7 @@ for each kind of question, so you get an answer faster.
 | Ask a usage question | {{SUPPORT_CHANNEL}} |
 | Report a bug you can reproduce | A new issue using the bug report form |
 | Suggest a feature | A new issue using the feature request form |
-| Report a security problem | [SECURITY.md](SECURITY.md) — privately, never a public issue |
+| Report a security problem | [SECURITY.md](SECURITY.md), privately, never a public issue |
 | Report a conduct problem | The contact in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 
 Please search existing issues and discussions before opening a new one;

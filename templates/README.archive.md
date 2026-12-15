@@ -10,7 +10,7 @@
 -->
 # {{PROJECT_NAME}}
 
-> ## Archived — no longer maintained
+> ## Archived, no longer maintained
 >
 > This repository was archived on {{ARCHIVE_DATE}}. It receives no
 > updates, fixes, or support, including security fixes. The code is
