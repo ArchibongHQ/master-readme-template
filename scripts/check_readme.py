@@ -24,7 +24,9 @@ Checks: leftover ``{{TOKENS}}``, required headings, badge count (warn
 above 7), images without alt text, licence section present, a dated
 status (required for ``full``/``archive``/``placeholder``), a screenshot
 or demo visual (warn when missing), forbidden placeholder phrases,
-``License`` vs canonical ``Licence`` heading spelling, and a word-count
+``License`` vs canonical ``Licence`` heading spelling, banned dash
+characters in prose (em dash U+2014 and en dash U+2013, counted as
+actual characters, code exempt), and a word-count
 size band per profile.
 
 Exit codes: 0 = pass, 1 = check failures (or warnings under
@@ -310,6 +312,17 @@ def check_text(text: str, profile: str = "full") -> Report:
     if profile in VISUAL_PROFILES and not has_visual:
         add("warn", "visual",
             "no screenshot, demo, or diagram found; add one real visual")
+
+    # Banned dashes in prose. Count actual characters, never a shell
+    # pattern: a grep escape once reported zero on a file with 41.
+    # Code is exempt because _prose strips fenced and inline code.
+    for char, name in ((chr(8212), "em dash U+2014"),
+                       (chr(8211), "en dash U+2013")):
+        count = prose.count(char)
+        if count:
+            add("fail", "banned-dash",
+                f"{count} {name} character(s) in prose; "
+                "use a comma, colon, full stop or hyphen instead")
 
     # Forbidden placeholder residue.
     for pattern, severity, label in FORBIDDEN:
