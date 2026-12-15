@@ -21,7 +21,7 @@
 |---|---|
 | Desktop app (three platforms) | Stable |
 | Plain-text task file format | Stable, versioned |
-| Import from CSV | Beta — tested on files up to 5,000 rows |
+| Import from CSV | Beta, tested on files up to 5,000 rows |
 | Sync between machines | Not built; use your own file-sync tool |
 | Mobile apps | Not planned |
 
@@ -30,7 +30,7 @@
 ## Contents
 
 - [What It Does](#what-it-does)
-- [Who It Is For — and Who It Is Not For](#who-it-is-for--and-who-it-is-not-for)
+- [Who It Is For, and Who It Is Not For](#who-it-is-for--and-who-it-is-not-for)
 - [Why This Exists](#why-this-exists)
 - [Visual Workflow](#visual-workflow)
 - [Quick Start](#quick-start)
@@ -46,22 +46,22 @@
 
 ## What It Does
 
-Pocket Board is a task board with exactly three columns — **To do**, **Doing**, and **Done** — and nothing else competing for your attention.
+Pocket Board is a task board with exactly three columns, **To do**, **Doing**, and **Done**, and nothing else competing for your attention.
 
 - **Keyboard-first.** Add a task with `n`, move it between columns with the arrow keys, edit with `Enter`, archive with `a`. Every action also works with the mouse.
 - **One plain-text file.** Your board is a single Markdown file, `board.md`, in a folder you choose. Open it in any text editor, back it up however you like, or keep it in version control.
 - **Due dates and tags, lightly.** Write `@fri` or `#errand` in a title; no forms, no date pickers. Press `d` for a daily view of what is due today or overdue.
 - **CSV import (beta)** from a spreadsheet export, and **fast, offline** starts in under a second with no network requests, ever.
 
-## Who It Is For — and Who It Is Not For
+## Who It Is For, and Who It Is Not For
 
 **For:** one person managing their own tasks who wants a board that opens instantly, works offline, and stores everything in a file they can read without the app.
 
-**Not for:** teams. There are no accounts, no assignments, no comments, and no shared boards, and none are planned. If you need collaboration, reminders pushed to your phone, or reporting across projects, use a team tool instead — Pocket Board will only frustrate you.
+**Not for:** teams. There are no accounts, no assignments, no comments, and no shared boards, and none are planned. If you need collaboration, reminders pushed to your phone, or reporting across projects, use a team tool instead, Pocket Board will only frustrate you.
 
 ## Why This Exists
 
-Most task tools grow until managing the tool takes longer than doing the tasks. Pocket Board is the paper three-column board, digitised under two rules: it opens instantly, and your data is a file you own. The constraints are the feature — three columns force a decision about what is actually in progress, and a plain-text file stays readable even if the app disappears.
+Most task tools grow until managing the tool takes longer than doing the tasks. Pocket Board is the paper three-column board, digitised under two rules: it opens instantly, and your data is a file you own. The constraints are the feature, three columns force a decision about what is actually in progress, and a plain-text file stays readable even if the app disappears.
 
 ## Visual Workflow
 
@@ -86,7 +86,7 @@ In words: capture a task into To do, pull it into Doing when you start, move it 
 
 1. Download the installer for your platform from the latest release page.
 2. Install and open Pocket Board.
-3. Choose a folder for `board.md` when asked — a synced folder works well if you use more than one computer.
+3. Choose a folder for `board.md` when asked, a synced folder works well if you use more than one computer.
 4. Press `n`, type your first task, and press `Enter`. Press `?` at any time for the full keyboard list.
 
 | Platform | Download | Notes |
@@ -112,7 +112,7 @@ Configuration lives in `pocket-board.toml` beside `board.md`, created on first r
 
 **Privacy:** Pocket Board collects nothing, sends nothing, and has no analytics, accounts, or network code. Your tasks exist only in `board.md` and `archive.md` on your disk.
 
-**Safety limits:** the app writes only inside the folder you chose and keeps a rolling `board.md.bak` backup of the previous save. It cannot protect a file you delete yourself — keep your own backups too.
+**Safety limits:** the app writes only inside the folder you chose and keeps a rolling `board.md.bak` backup of the previous save. It cannot protect a file you delete yourself, keep your own backups too.
 
 ## Repository Map
 
@@ -146,7 +146,7 @@ The file format is sacred: any change to how `board.md` is written needs a round
 | CSV import out of beta | Next |
 | Recurring tasks (`@every-mon`) | Planned, design open |
 | Print view for the daily list | Planned |
-| Team features, accounts, mobile apps | Not planned — see Who It Is Not For |
+| Team features, accounts, mobile apps | Not planned, see Who It Is Not For |
 
 ## Contributing
 

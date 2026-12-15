@@ -81,10 +81,10 @@ Last verified: {{DATE}} against release {{VERSION}}.
   Keep/delete: Always keep.
   Anti-pattern: Padding the list with roadmap items written as shipped.
 -->
-- **{{FEATURE_1}}** — {{FEATURE_1_OUTCOME}}
-- **{{FEATURE_2}}** — {{FEATURE_2_OUTCOME}}
-- **{{FEATURE_3}}** — {{FEATURE_3_OUTCOME}}
-- **{{FEATURE_4}}** — {{FEATURE_4_OUTCOME}}
+- **{{FEATURE_1}}**, {{FEATURE_1_OUTCOME}}
+- **{{FEATURE_2}}**, {{FEATURE_2_OUTCOME}}
+- **{{FEATURE_3}}**, {{FEATURE_3_OUTCOME}}
+- **{{FEATURE_4}}**, {{FEATURE_4_OUTCOME}}
 
 ### What This Is Not
 

@@ -51,12 +51,12 @@ in good faith will never be held against you.
 Maintainers may take any action they judge appropriate, in proportion to
 the behaviour:
 
-1. **Correction** — a private note explaining what was wrong and what is
+1. **Correction**, a private note explaining what was wrong and what is
    expected instead.
-2. **Warning** — a formal warning, possibly with a temporary limit on
+2. **Warning**, a formal warning, possibly with a temporary limit on
    participation.
-3. **Temporary ban** — removal from project spaces for a stated period.
-4. **Permanent ban** — removal from all project spaces.
+3. **Temporary ban**, removal from project spaces for a stated period.
+4. **Permanent ban**, removal from all project spaces.
 
 Maintainers who break this code are subject to the same consequences.
 Anyone involved in a report who has a conflict of interest will step

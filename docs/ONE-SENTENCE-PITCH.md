@@ -1,9 +1,9 @@
 # The One-Sentence Pitch
 
 Every project is defined and described in one sentence first. That sentence
-is the definition. Everything else — the README, the repository description,
+is the definition. Everything else, the README, the repository description,
 the website hero, the landing page, the pitch deck, the app listing, the
-social bio, branding and marketing copy — expands from it and never
+social bio, branding and marketing copy, expands from it and never
 contradicts it. The same sentence, or its exact components, is reused on
 every surface, so the project reads identically everywhere it is described.
 
@@ -22,8 +22,8 @@ For a project or product rather than a company, adapt the opening only:
 
 If you cannot describe the project in one sentence, you do not understand it
 well enough yet. Fix the definition, not the sentence. This sentence is the
-opening line of every pitch at any length — elevator, three minutes, twenty
-minutes — and of every description at any length. Memorability is the goal:
+opening line of every pitch at any length, elevator, three minutes, twenty
+minutes, and of every description at any length. Memorability is the goal:
 the reader should be able to repeat it back.
 
 ## The four components
@@ -36,20 +36,20 @@ the reader should be able to repeat it back.
    "small businesses", "consumers", "developers" and "everyone" are too
    large to mean anything. "Office administrators at companies with fewer
    than 50 staff" is an audience. In business-to-business work, name the
-   individual buyer — the person who signs — not the company. Specificity
+   individual buyer, the person who signs, not the company. Specificity
    signals that the market is understood.
 3. **Problem solved.** In words everyone understands: "reduce the time
    collecting bill payments", "turn weekly lists into tidy reports". The
    problem connects the offering to the audience; without it, the sentence
    is a feature list. It must also show how this is better than the
-   existing alternatives — if a search engine already does it, the sentence
-   must say why this wins — and, where the project is commercial, hint at
+   existing alternatives, if a search engine already does it, the sentence
+   must say why this wins, and, where the project is commercial, hint at
    the revenue model: a hand in the transaction, not a bystander's view
    of it.
 4. **Secret sauce.** The unique approach that shows mastery of the problem:
    the method, the data, the network, the constraint you removed. It
    differentiates the project from the competition or hooks the audience
-   in a way that makes it memorable — ideally the thing that keeps them
+   in a way that makes it memorable, ideally the thing that keeps them
    coming back. Never leave it out; a pitch without sauce is a description
    of a category.
 
@@ -63,7 +63,7 @@ the reader should be able to repeat it back.
 - **Keep it short.** It is easy to write a long sentence. The right thing is
   to be concise. One sentence, read aloud in one breath.
 - **Facts, not adjectives.** Every component must be true today. A planned
-  offering is described as planned, in the status line — not smuggled into
+  offering is described as planned, in the status line, not smuggled into
   the pitch.
 
 ## Worked examples
@@ -98,8 +98,8 @@ No adjectives doing work that facts should do.
 | Social bio | The components compressed: offering, audience, problem |
 | Branding and marketing copy | Expanded from the sentence, never contradicting it |
 
-When any component changes — a new audience, a new offering, a sharper
-sauce — the sentence changes everywhere in the same pass. A project described
+When any component changes, a new audience, a new offering, a sharper
+sauce, the sentence changes everywhere in the same pass. A project described
 three ways on three surfaces is three projects in the reader's mind.
 
 ## Checking it

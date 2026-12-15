@@ -30,7 +30,7 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 - **Not that:** Architecture, implementation detail, or adjectives. "Powerful and flexible" does no work here; "exports a printable summary" does.
 - **Delete when:** Never. A README that cannot say what the project does is not finished.
 
-## Who It Is For — and Who It Is Not For
+## Who It Is For, and Who It Is Not For
 
 - **Purpose:** Help the wrong reader leave early and the right reader commit.
 - **Write this:** The intended users and situations, then the honest exclusions: who should not install this, what it deliberately does not do, what it will never do.
@@ -40,7 +40,7 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 ## Why This Exists
 
 - **Purpose:** The problem, the gap, and the evidence that this project is the right shape of answer.
-- **Write this:** The concrete pain, what existing options get wrong or leave undone, and any numbers you can stand behind — measured, sourced, dated. A comparison table belongs here if it is honest about where the project loses.
+- **Write this:** The concrete pain, what existing options get wrong or leave undone, and any numbers you can stand behind, measured, sourced, dated. A comparison table belongs here if it is honest about where the project loses.
 - **Not that:** A founding myth, invented market size, or a comparison rigged to win every row.
 - **Delete when:** The project is a pure reference or archive, where provenance replaces motivation.
 
@@ -49,14 +49,14 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 - **Purpose:** Show the shape of using the project before explaining it in prose.
 - **Write this:** One editable diagram (for example Mermaid) of the main flow from input to outcome, plus one prose sentence carrying the same meaning for readers who cannot see the diagram. A real screenshot or example output sits near here too.
 - **Not that:** A diagram of internal classes, a decorative image, or a workflow the product does not actually follow.
-- **Delete when:** There is no flow to show — a static reference set. Even then, one real visual or worked example stays.
+- **Delete when:** There is no flow to show, a static reference set. Even then, one real visual or worked example stays.
 
 ## Architecture
 
 - **Purpose:** How the thing is built, for contributors and evaluators.
 - **Write this:** The major components, how they communicate, the stack with reasons, and where state lives. A second diagram if the workflow diagram cannot carry it.
 - **Not that:** A file-by-file dump (that is the repository map), or technology names with no reason attached.
-- **Delete when:** Lite, skill, archive, and placeholder variants, or when the whole project is one file — say that in one line instead.
+- **Delete when:** Lite, skill, archive, and placeholder variants, or when the whole project is one file, say that in one line instead.
 
 ## Quick Start
 
@@ -67,7 +67,7 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 
 ## Standard Procedure
 
-- **Purpose:** The full, repeatable way the project is operated once installed — the runbook.
+- **Purpose:** The full, repeatable way the project is operated once installed, the runbook.
 - **Write this:** The normal cycle of use, step by step, including the checks that prove each step worked, the failure modes, and what to do when they happen.
 - **Not that:** A repeat of the quick start at greater length, or tribal knowledge with the crucial step left implicit.
 - **Delete when:** The project has no operating cycle beyond the quick start (most lite and skill variants).
@@ -75,7 +75,7 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 ## Agent Skill and MCP
 
 - **Purpose:** State how coding agents and agent tools use this project, where that is a real surface.
-- **Write this:** Whether a skill file ships, where it lives, how to install it, which agents or hosts are supported, and — only if a server actually ships — the tool list, transports, and per-client configuration with placeholders instead of real keys.
+- **Write this:** Whether a skill file ships, where it lives, how to install it, which agents or hosts are supported, and, only if a server actually ships, the tool list, transports, and per-client configuration with placeholders instead of real keys.
 - **Not that:** Agent support claimed but not shipped, or configuration examples containing real credentials.
 - **Delete when:** The project ships no skill and no server. Deleting is correct; claiming is not. The skill variant promotes this section toward the top.
 
@@ -89,7 +89,7 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 ## Configuration, Privacy, and Safety
 
 - **Purpose:** Everything a cautious adopter asks before trusting the project with data, keys, or money.
-- **Write this:** Configuration options and where they live, environment variables by name (never by value), what data is collected, stored, sent, and to whom, what it costs to run, and the safety limits — what the project refuses to do, and what it cannot protect against.
+- **Write this:** Configuration options and where they live, environment variables by name (never by value), what data is collected, stored, sent, and to whom, what it costs to run, and the safety limits, what the project refuses to do, and what it cannot protect against.
 - **Not that:** "We take privacy seriously" with no specifics, or example configuration containing a real key.
 - **Delete when:** Almost never. A project with genuinely no configuration and no data still earns two honest sentences saying so.
 
@@ -105,12 +105,12 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 - **Purpose:** How to build, test, and change the project.
 - **Write this:** The exact commands for setup, build, test, and lint, in a table or short blocks, plus the rules that keep changes acceptable: branch and pull-request flow, commit style, what a change must include.
 - **Not that:** Commands that only work on the maintainer's machine, or a test command that does not run the tests.
-- **Delete when:** Archive and placeholder variants. Private variants keep it — future you is a contributor.
+- **Delete when:** Archive and placeholder variants. Private variants keep it, future you is a contributor.
 
 ## Roadmap
 
 - **Purpose:** Direction, labelled by honesty state.
-- **Write this:** Near-term items with states — done, next, planned, as-needed — and a pointer to the status table as the source of truth for today. Version history lives in releases and the changelog, not as a stack of headings here.
+- **Write this:** Near-term items with states, done, next, planned, as-needed, and a pointer to the status table as the source of truth for today. Version history lives in releases and the changelog, not as a stack of headings here.
 - **Not that:** Dates you will miss, features described as if shipped, or a roadmap that is really a wish list with no ordering.
 - **Delete when:** The project is finished, archived, or maintained without a direction. Say which, in the status section.
 
@@ -119,14 +119,14 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 - **Purpose:** The path from reader to contributor, with the rules stated before the first pull request.
 - **Write this:** How to report a bug (with what evidence), how to propose a change, branch and commit conventions, what tests a change needs, and a link to the full contributing file if one exists. The README summarises; it does not duplicate.
 - **Not that:** "Contributions welcome" with no path, or rules enforced in review that appear nowhere in writing.
-- **Delete when:** Private and archive variants — replaced there by who may change the code, or a statement that the archive takes no changes.
+- **Delete when:** Private and archive variants, replaced there by who may change the code, or a statement that the archive takes no changes.
 
 ## Legal
 
 - **Purpose:** The disclaimers and responsibilities that are not the licence.
 - **Write this:** Accuracy responsibility, advice disclaimers where the domain needs them (money, health, safety), third-party notices, and the rule against publishing invented proof or committing secrets and personal data.
 - **Not that:** Copied legal boilerplate for risks the project does not carry, or silence where the domain plainly needs a disclaimer.
-- **Delete when:** The project carries no advice, data, or third-party surface — rare, and the licence section still stays.
+- **Delete when:** The project carries no advice, data, or third-party surface, rare, and the licence section still stays.
 
 ## Licence
 
@@ -140,4 +140,4 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 - **Purpose:** One named human accountable for the project, and the closing word.
 - **Write this:** The maintainer named once, in full, how to reach them through the project's own channels, and one or two sentences on how the project is run.
 - **Not that:** The maintainer's name scattered through the document, personal contact details that should stay private, or a support promise the project cannot keep.
-- **Delete when:** Never. Accountability is not optional, even in an archive — there it names who preserved the work and why.
+- **Delete when:** Never. Accountability is not optional, even in an archive, there it names who preserved the work and why.
