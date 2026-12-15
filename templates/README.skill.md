@@ -132,9 +132,9 @@ and restart your agent.
 -->
 Start with these:
 
-- **{{FEATURE_1}}** — {{FEATURE_1_OUTCOME}}
-- **{{FEATURE_2}}** — {{FEATURE_2_OUTCOME}}
-- **{{FEATURE_3}}** — {{FEATURE_3_OUTCOME}}
+- **{{FEATURE_1}}**: {{FEATURE_1_OUTCOME}}
+- **{{FEATURE_2}}**: {{FEATURE_2_OUTCOME}}
+- **{{FEATURE_3}}**: {{FEATURE_3_OUTCOME}}
 
 <!-- OPTIONAL: skill-catalogue -->
 ### Full catalogue
@@ -188,13 +188,13 @@ repeatable and testable.
   Anti-pattern: Cherry-picked output presented as typical, or examples
   that only work with unstated setup.
 -->
-**Example 1 — {{EXAMPLE_1_TITLE}}**
+**Example 1, {{EXAMPLE_1_TITLE}}**
 
 > {{EXAMPLE_1_PROMPT}}
 
 Expected result: {{EXAMPLE_1_RESULT}}
 
-**Example 2 — {{EXAMPLE_2_TITLE}}**
+**Example 2, {{EXAMPLE_2_TITLE}}**
 
 > {{EXAMPLE_2_PROMPT}}
 

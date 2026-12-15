@@ -5,14 +5,14 @@
   Never put secrets, credentials, or private URLs in this file.
 -->
 
-# {{PROJECT_NAME}} — instructions for coding agents
+# {{PROJECT_NAME}}: instructions for coding agents
 
 {{ONE_SENTENCE_PITCH}}
 
 This file is the contract for any coding agent (and any new contributor)
 working in this repository. The README is written for users; this file is
 written for whoever changes the code. When the two disagree about a
-command, fix one of them in the same change — they must not drift.
+command, fix one of them in the same change, they must not drift.
 
 ## Commands
 

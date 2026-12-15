@@ -81,10 +81,10 @@ Last verified: {{DATE}} against version {{VERSION}}.
   Anti-pattern: Feature marketing aimed at buyers who will never read
   this file.
 -->
-- **{{FEATURE_1}}** — {{FEATURE_1_OUTCOME}}
-- **{{FEATURE_2}}** — {{FEATURE_2_OUTCOME}}
-- **{{FEATURE_3}}** — {{FEATURE_3_OUTCOME}}
-- **{{FEATURE_4}}** — {{FEATURE_4_OUTCOME}}
+- **{{FEATURE_1}}**: {{FEATURE_1_OUTCOME}}
+- **{{FEATURE_2}}**: {{FEATURE_2_OUTCOME}}
+- **{{FEATURE_3}}**: {{FEATURE_3_OUTCOME}}
+- **{{FEATURE_4}}**: {{FEATURE_4_OUTCOME}}
 
 ### What This Is Not
 
@@ -270,7 +270,7 @@ Agent-facing rules live in [AGENTS.md](AGENTS.md).
 -->
 - **Owner:** {{OWNER_TEAM}}
 - **Questions:** {{QUESTIONS_CHANNEL}}
-- **Incidents:** {{INCIDENT_CHANNEL}} — {{INCIDENT_EXPECTATION}}
+- **Incidents:** {{INCIDENT_CHANNEL}}, {{INCIDENT_EXPECTATION}}
 - **Security reports:** {{SECURITY_REPORTING_ROUTE}}
 
 ## Legal and Privacy

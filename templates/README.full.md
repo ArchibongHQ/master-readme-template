@@ -140,22 +140,22 @@ Last verified: {{DATE}} against release {{VERSION}}.
 
 {{CAPABILITY_GROUP_1_DESCRIPTION}}
 
-- **{{FEATURE_1}}** — {{FEATURE_1_OUTCOME}}
-- **{{FEATURE_2}}** — {{FEATURE_2_OUTCOME}}
+- **{{FEATURE_1}}**: {{FEATURE_1_OUTCOME}}
+- **{{FEATURE_2}}**: {{FEATURE_2_OUTCOME}}
 
 ### {{CAPABILITY_GROUP_2}}
 
 {{CAPABILITY_GROUP_2_DESCRIPTION}}
 
-- **{{FEATURE_3}}** — {{FEATURE_3_OUTCOME}}
-- **{{FEATURE_4}}** — {{FEATURE_4_OUTCOME}}
+- **{{FEATURE_3}}**: {{FEATURE_3_OUTCOME}}
+- **{{FEATURE_4}}**: {{FEATURE_4_OUTCOME}}
 
 ### {{CAPABILITY_GROUP_3}}
 
 {{CAPABILITY_GROUP_3_DESCRIPTION}}
 
-- **{{FEATURE_5}}** — {{FEATURE_5_OUTCOME}}
-- **{{FEATURE_6}}** — {{FEATURE_6_OUTCOME}}
+- **{{FEATURE_5}}**: {{FEATURE_5_OUTCOME}}
+- **{{FEATURE_6}}**: {{FEATURE_6_OUTCOME}}
 
 ## Who It Is For
 
@@ -168,9 +168,9 @@ Last verified: {{DATE}} against release {{VERSION}}.
 -->
 {{PROJECT_NAME}} is for {{PRIMARY_AUDIENCE}} who {{AUDIENCE_JOB_TO_BE_DONE}}.
 
-- {{AUDIENCE_1}} — {{AUDIENCE_1_REASON}}
-- {{AUDIENCE_2}} — {{AUDIENCE_2_REASON}}
-- {{AUDIENCE_3}} — {{AUDIENCE_3_REASON}}
+- {{AUDIENCE_1}}, {{AUDIENCE_1_REASON}}
+- {{AUDIENCE_2}}, {{AUDIENCE_2_REASON}}
+- {{AUDIENCE_3}}, {{AUDIENCE_3_REASON}}
 
 ### What This Is Not
 
@@ -656,7 +656,7 @@ Current release: **{{VERSION}}** ({{DATE}}). {{ROADMAP_INTRO}}
 
 **Not planned**
 
-- {{NOT_PLANNED_1}} — {{NOT_PLANNED_1_REASON}}
+- {{NOT_PLANNED_1}}, {{NOT_PLANNED_1_REASON}}
 
 Version history lives in [CHANGELOG.md](CHANGELOG.md) and the
 [releases page](https://github.com/{{REPO_OWNER}}/{{REPO_NAME}}/releases),
