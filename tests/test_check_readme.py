@@ -261,3 +261,26 @@ MIT. {filler(10)}
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BannedDashTests(unittest.TestCase):
+    def test_real_em_dash_in_prose_fails(self):
+        text = lite_readme(extra="A sentence " + chr(8212) + " broken here.")
+        report = check_readme.check_text(text, profile="lite")
+        self.assertIn("banned-dash", codes(report, "fail"))
+        self.assertFalse(report.passed())
+
+    def test_real_en_dash_in_prose_fails(self):
+        text = lite_readme(extra="Open 9" + chr(8211) + "5 daily.")
+        report = check_readme.check_text(text, profile="lite")
+        self.assertIn("banned-dash", codes(report, "fail"))
+
+    def test_clean_prose_passes_dash_check(self):
+        report = check_readme.check_text(lite_readme(), profile="lite")
+        self.assertNotIn("banned-dash", codes(report))
+
+    def test_dash_inside_code_is_exempt(self):
+        extra = "Example: `" + chr(8212) + "` and\n\n```\n" + chr(8211) + "\n```"
+        report = check_readme.check_text(lite_readme(extra=extra),
+                                         profile="lite")
+        self.assertNotIn("banned-dash", codes(report))
