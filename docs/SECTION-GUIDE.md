@@ -135,6 +135,43 @@ Every section in the skeleton, in order: what it is for, what to write, what not
 - **Not that:** A bare one-line pointer, a licence named here that the `LICENSE` file contradicts, or no section at all.
 - **Delete when:** Never. Every variant, including archive and placeholder, carries a licence section. No licence stated means nobody may use the work.
 
+## Rich README blocks (optional, full template)
+
+Add these only when the project has earned them. Each one is an optional
+block in the full template, with guidance in place.
+
+- **Translations row and New in version line.** A language line under the
+  hero, and one line for the newest release with a short demo. Both rot
+  fast. Keep them current or delete them.
+- **Proof story.** The maker's own run with checkable numbers and one
+  captioned screenshot of real use. Public user stories only with
+  permission on record, each linkable to its source.
+- **Question-led benefits.** What It Does led by the questions the user
+  asks, everyday commands first, full catalogue grouped by stage of the
+  journey. The long tail lives in docs.
+- **What It Will Not Do.** The refusals, each with the mechanism that
+  enforces it and the point where the human decides.
+- **Install choice.** Fastest path first, manual path, other ways to run
+  it, which one a first-time user should pick, what first launch does,
+  and a non-terminal path if one exists.
+- **Works with matrix.** Each tested agent or CLI and how you ask it,
+  one canonical instruction file, thin wrappers, plain language always.
+- **What leaves your computer.** Every network destination in a table:
+  what is sent, when, how to stop it, and what is never sent.
+- **Go Deeper.** A docs link map by reader job: setup, free or cheap
+  running, automation, backup, platform notes.
+- **Community and Sponsors.** Only with real community and real sponsors.
+  Sponsorship buys labelled visibility, never influence.
+- **Legal in four points.** You control your data, you control the tool
+  and review output, you follow third-party terms, no outcome is
+  guaranteed. Name the official sources. Split code, data, and brand
+  licences in one line each when they differ.
+
+What not to copy from rich READMEs: badge walls, keyword-stuffed
+descriptions, superlative claims, an exhaustive command table in the
+README, translations nobody maintains, and proof that cannot be opened
+and checked.
+
 ## Maintainer Note
 
 - **Purpose:** One named human accountable for the project, and the closing word.

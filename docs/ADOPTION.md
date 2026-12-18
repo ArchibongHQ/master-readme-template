@@ -130,3 +130,18 @@ Template repositories have no upstream sync: once adopted, your README and the t
 ```
 
 Keep it. When the template releases a new version, compare its release notes against your stamp: adopt the changes that serve your project, skip the rest deliberately, and update the stamp when you do. Drift you chose is fine; drift you never noticed is how a fleet of repositories ends up with five heading vocabularies and no status table anywhere. Re-running the checker before every release catches the mechanical half of drift; reading your own first screen once per release catches the rest.
+
+
+## 10. Trust files, in two tiers
+
+Launch tier, from the scaffold: CONTRIBUTING, CODE_OF_CONDUCT, SECURITY,
+SUPPORT, CHANGELOG, issue forms, PR template, CODEOWNERS, AGENTS.md.
+
+Mature tier, add when the project has users or contributors to protect:
+CITATION.cff (how to cite it), GOVERNANCE.md (who decides), MAINTAINERS.md
+(who merges), TRADEMARK.md (name and brand rules, separate from the code
+licence), a legal disclaimer file, a data contract if other tools read
+your files, ARCHITECTURE.md separate from the README, and a contributors
+list that credits non-code work. Templates for the first four are in the
+scaffold. Add each file when it becomes true, not before: an empty
+governance file is a promise nobody made.

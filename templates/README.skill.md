@@ -130,6 +130,9 @@ and restart your agent.
   first, the full catalogue after.
   Anti-pattern: Listing every reference file as if it were a feature.
 -->
+<!-- Guidance: lead with the questions the user asks, answer each in one
+     line, everyday commands first, full catalogue after, grouped by stage
+     of the user's journey. -->
 Start with these:
 
 - **{{FEATURE_1}}**, {{FEATURE_1_OUTCOME}}
@@ -158,6 +161,15 @@ Start with these:
 -->
 - It is not {{NOT_THIS_1}}. {{NOT_THIS_1_EXPLANATION}}
 - It does not {{DOES_NOT_1}}. {{DOES_NOT_1_EXPLANATION}}
+
+<!-- OPTIONAL: will-not-do -->
+### What {{PROJECT_NAME}} Will Not Do
+
+<!-- Guidance: name each refusal and the mechanism that enforces it.
+     Say where the human decides. -->
+- **{{REFUSAL_1}}.** {{REFUSAL_1_MECHANISM}}
+- **{{REFUSAL_2}}.** {{REFUSAL_2_MECHANISM}}
+<!-- /OPTIONAL: will-not-do -->
 
 ## How It Works
 
