@@ -96,6 +96,15 @@ Last verified: {{DATE}} against release {{VERSION}}.
 - It is not {{NOT_THIS_1}}. {{NOT_THIS_1_EXPLANATION}}
 - It does not {{DOES_NOT_1}}. {{DOES_NOT_1_EXPLANATION}}
 
+<!-- OPTIONAL: will-not-do -->
+### What {{PROJECT_NAME}} Will Not Do
+
+<!-- Guidance: name each refusal and the mechanism that enforces it.
+     Say where the human decides. -->
+- **{{REFUSAL_1}}.** {{REFUSAL_1_MECHANISM}}
+- **{{REFUSAL_2}}.** {{REFUSAL_2_MECHANISM}}
+<!-- /OPTIONAL: will-not-do -->
+
 ## Quick Start
 
 <!--

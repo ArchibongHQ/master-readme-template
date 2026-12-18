@@ -143,7 +143,7 @@ Three layers, each with one job:
 | Layer | Files | Job |
 |---|---|---|
 | Templates | `templates/` | The six skeletons. Structure and guidance comments only; every project fact is a token |
-| Scaffold | `scaffold/` | The supporting files a repository needs on day one: community health files, issue and pull-request templates, an agent-instructions template |
+| Scaffold | `scaffold/` | The supporting files a repository needs on day one, plus mature-tier trust files (citation, governance, maintainers, trademark) for when a project has users to protect |
 | Gate | `scripts/check_readme.py`, `tests/` | Scores an adopted README against the standard and fails on leftover tokens, missing sections, missing licence, undated status and hype in the pitch |
 
 The guides in `docs/` explain the layers; the worked example in `examples/` proves the target. Nothing here runs a service, holds data, or needs an account: adoption is copying files and replacing tokens.
@@ -221,7 +221,7 @@ This repository ships no agent skill and no MCP server, and does not claim eithe
 | [`LICENSE`](LICENSE) | The template's own licence (MIT). Adopters replace it with their project's licence |
 | [`.gitignore`](.gitignore) | Generic ignore rules: operating-system files, editors, secrets, dependencies, build output |
 | [`templates/`](templates/) | The six README variants: full, lite, skill, private, archive, placeholder |
-| [`scaffold/`](scaffold/) | Supporting files a new repository needs on day one: community health files, issue and pull-request templates |
+| [`scaffold/`](scaffold/) | Supporting files: day-one community health files, plus mature-tier trust files |
 | [`docs/ADOPTION.md`](docs/ADOPTION.md) | Step-by-step adoption: template creation, token sweep, metadata checklist, licence choice, screenshots, releases, drift |
 | [`docs/ONE-SENTENCE-PITCH.md`](docs/ONE-SENTENCE-PITCH.md) | How every project is defined in one sentence, and where that sentence is reused |
 | [`docs/SECTION-GUIDE.md`](docs/SECTION-GUIDE.md) | Every section explained: purpose, write this not that, and when to delete it |

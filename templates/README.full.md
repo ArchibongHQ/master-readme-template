@@ -45,6 +45,20 @@
 <img src="{{SCREENSHOT_PATH}}" alt="{{SCREENSHOT_ALT_TEXT}}" width="880">
 <!-- /OPTIONAL: hero-screenshot -->
 
+<!-- OPTIONAL: translations -->
+{{LANGUAGE_LINKS}}
+<!-- Guidance: one line of links to translated READMEs (README.<lang>.md).
+     Only add a language when a person or a checked process keeps it current.
+     A stale translation is worse than none. Add a drift check in CI. -->
+<!-- /OPTIONAL: translations -->
+
+<!-- OPTIONAL: whats-new -->
+**New in {{VERSION}}:** {{WHATS_NEW_LINE}} [Watch it ({{DEMO_SECONDS}} s)]({{DEMO_URL}})
+<!-- Guidance: one line for the newest release, with a short demo if one
+     exists. Update it at every release or delete it. Never leave last
+     year's news at the top. -->
+<!-- /OPTIONAL: whats-new -->
+
 [![Licence](https://img.shields.io/badge/licence-{{LICENCE_ID}}-blue)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/{{REPO_OWNER}}/{{REPO_NAME}})](https://github.com/{{REPO_OWNER}}/{{REPO_NAME}}/releases)
 [![Status](https://img.shields.io/badge/status-{{STATUS}}-brightgreen)](#current-status)
@@ -135,6 +149,10 @@ Last verified: {{DATE}} against release {{VERSION}}.
   fold the rest into docs/.
   Anti-pattern: A flat feature dump, marketing adjectives with no verb,
   or features that exist only on the roadmap.
+  Strong form: lead with the questions the user asks ("Still open?",
+  "Worth it?", "Who do I talk to?") and answer each in one line. Put the
+  five everyday commands or actions first, then the full catalogue grouped
+  by stage of the user's journey, in a table. Move the long tail to docs/.
 -->
 ### {{CAPABILITY_GROUP_1}}
 
@@ -178,6 +196,18 @@ Last verified: {{DATE}} against release {{VERSION}}.
 - It is not {{NOT_THIS_2}}. {{NOT_THIS_2_EXPLANATION}}
 - It does not {{DOES_NOT_1}}. {{DOES_NOT_1_EXPLANATION}}
 
+<!-- OPTIONAL: will-not-do -->
+### What {{PROJECT_NAME}} Will Not Do
+
+<!-- Guidance: the refusals are a feature. Name each one, then name the
+     mechanism that enforces it (the file, the gate, the missing transport),
+     not just the intention. State where the human decides. Keep this list
+     short enough to defend in code review. -->
+- **{{REFUSAL_1}}.** {{REFUSAL_1_MECHANISM}}
+- **{{REFUSAL_2}}.** {{REFUSAL_2_MECHANISM}}
+- **{{REFUSAL_3}}.** {{REFUSAL_3_MECHANISM}}
+<!-- /OPTIONAL: will-not-do -->
+
 ## Why This Exists
 
 <!--
@@ -193,6 +223,15 @@ Last verified: {{DATE}} against release {{VERSION}}.
 Before this, {{OLD_WAY_DESCRIPTION}}. That meant {{OLD_WAY_COST}}.
 
 {{PROJECT_NAME}} exists to {{CORE_PROMISE}}. For example, {{CONCRETE_EXAMPLE}}.
+
+<!-- OPTIONAL: proof-story -->
+{{PROOF_STORY}}
+<!-- Guidance: the maker's own run, with real numbers that can be checked:
+     what went in, what came out, what changed. One short paragraph and one
+     captioned screenshot of real use. Never invented users, counts, or
+     testimonials. Public user stories only with permission on record, each
+     one linkable to its source. -->
+<!-- /OPTIONAL: proof-story -->
 
 ## Visual Workflow
 
@@ -296,6 +335,12 @@ In words: {{ARCHITECTURE_PLAIN_SENTENCE}}
 You should see {{EXPECTED_FIRST_RESULT}}. If you see something else, check
 [FAQ / Troubleshooting](#faq--troubleshooting) before opening an issue.
 
+<!-- Guidance: name the fastest path first (one command), then the manual
+     path, then other ways to run it. Say which one a first-time user should
+     pick and why. Note prerequisites in one line. Say what first launch
+     does, so nobody hand-edits config they do not need to touch. If a
+     non-terminal path exists (web version, download, waitlist), link it
+     here for readers who will never open a terminal. -->
 <!-- OPTIONAL: quick-start-alternatives -->
 Other ways in:
 
@@ -372,6 +417,20 @@ Expected result: {{EXPECTED_VERIFICATION_RESULT}}.
   Anti-pattern: Listing agent support that was never tested, or tool
   descriptions that claim more than the tools do.
 -->
+<!-- OPTIONAL: agent-compatibility -->
+### Works with
+
+| Agent or CLI | How you ask |
+| --- | --- |
+| {{AGENT_1}} | {{AGENT_1_INVOCATION}} |
+| {{AGENT_2}} | {{AGENT_2_INVOCATION}} |
+| Any other agent | Plain language: "{{PLAIN_LANGUAGE_EXAMPLE}}" |
+
+<!-- Guidance: one canonical instruction file, thin wrappers per tool, the
+     same routing everywhere. List only agents actually tested, with the
+     date tested. Plain language must work in every row. -->
+<!-- /OPTIONAL: agent-compatibility -->
+
 <!-- OPTIONAL: agent-skill -->
 ### Agent skill
 
@@ -467,6 +526,22 @@ values. Example files contain placeholders only, never real credentials.
 written to {{KEY_NEVER_WRITTEN_TO}}. Expected cost: {{COST_EXPECTATION}}.
 <!-- /OPTIONAL: bring-your-own-keys -->
 
+<!-- OPTIONAL: data-egress -->
+### What leaves your computer
+
+| Destination | What is sent | When | How to stop it |
+| --- | --- | --- | --- |
+| {{DESTINATION_1}} | {{DATA_SENT_1}} | {{WHEN_SENT_1}} | {{OPT_OUT_1}} |
+| {{DESTINATION_2}} | {{DATA_SENT_2}} | {{WHEN_SENT_2}} | {{OPT_OUT_2}} |
+| Nowhere else | {{NEVER_SENT}} | Never | Not applicable |
+
+<!-- Guidance: every network destination, in plain words, including logos,
+     update checks, and package downloads. Say what is never sent. Give a
+     debug command that prints the exact requests without sending them, if
+     one exists. Link the privacy notice for who runs any server and how
+     long it keeps data. -->
+<!-- /OPTIONAL: data-egress -->
+
 ### Privacy and safety
 
 - **Data stored:** {{DATA_STORED}} at {{DATA_LOCATION}}.
@@ -558,6 +633,19 @@ Run `{{HELP_COMMAND}}` for the full, always-current reference.
 {{USE_CASE_2_COMMAND}}
 ```
 <!-- /OPTIONAL: use-cases -->
+
+<!-- OPTIONAL: go-deeper -->
+## Go Deeper
+
+<!-- Guidance: a link map by reader job, not by folder. One line per doc:
+     setup, running it cheaply or free, automation, backup, platform notes,
+     FAQ, architecture. The README sells and orients; docs/ carries depth. -->
+- **Set it up properly:** [{{DOC_1_TITLE}}]({{DOC_1_PATH}})
+- **Run it for free or cheaply:** [{{DOC_2_TITLE}}]({{DOC_2_PATH}})
+- **Automate it:** [{{DOC_3_TITLE}}]({{DOC_3_PATH}})
+- **Back up your data:** [{{DOC_4_TITLE}}]({{DOC_4_PATH}})
+- **Platform notes:** [{{DOC_5_TITLE}}]({{DOC_5_PATH}})
+<!-- /OPTIONAL: go-deeper -->
 
 ## Repository Map
 
@@ -662,6 +750,26 @@ Version history lives in [CHANGELOG.md](CHANGELOG.md) and the
 [releases page](https://github.com/{{REPO_OWNER}}/{{REPO_NAME}}/releases),
 not in this README.
 
+<!-- OPTIONAL: community-and-proof -->
+## Community
+
+<!-- Guidance: only with real community. Link public user stories that a
+     reader can open and check, the discussion room, and how to add a story.
+     A principles or manifesto page works when people can sign it in public
+     and every signature can be audited. Delete this block until then. -->
+{{COMMUNITY_PARAGRAPH}}
+<!-- /OPTIONAL: community-and-proof -->
+
+<!-- OPTIONAL: sponsors -->
+## Sponsors
+
+{{SPONSOR_LINE}}
+
+> Sponsorship buys clearly labelled visibility, never influence. No amount
+> of money changes the roadmap or places anything in the product. Sponsors
+> never appear in results, rankings, or recommendations.
+<!-- /OPTIONAL: sponsors -->
+
 ## Contributing
 
 <!--
@@ -704,6 +812,13 @@ public issue.
 - **Response expectation:** {{SUPPORT_EXPECTATION}}
 
 ## Legal and Privacy
+
+<!-- Guidance: four plain points before the long text. You control your
+     data. You control the tool and review its output. You follow the terms
+     of the services you use it with. No outcome is guaranteed. Then link
+     the full disclaimer. Name the official sources, so readers can spot
+     copies charging money in the project's name. If code, data, and brand
+     carry different licences, say so in one line each. -->
 
 <!--
   Purpose: The legal shape of using this software: what it is not, whose
